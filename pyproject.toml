@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "msc-cruise-companion"
+version = "0.1.0"
+description = "Read-only headless CLI and offline JSON cache for MSC Cruises itineraries, schedules, venues, and private reservation status."
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [{ name = "James Sturges" }]
+requires-python = ">=3.9"
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/jamessturges/msc-cruise-companion"
+Repository = "https://github.com/jamessturges/msc-cruise-companion"
+
+[project.scripts]
+msc-companion = "msc:main"
+
+[tool.setuptools]
+py-modules = ["msc", "msc_auth", "msc_client", "normalizer", "reservation"]
